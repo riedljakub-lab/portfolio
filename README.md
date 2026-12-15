@@ -1,3 +1,3 @@
 # Jakub Riedl
 
-https://riedljakub-lab.github.io/cv/
+(https://riedljakub-lab.github.io/portfolio/)

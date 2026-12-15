@@ -4,3 +4,7 @@
 .claude/settings.local.json
 *.pem
 *.key
+
+# Markdown stays local: only README.md may be pushed
+*.md
+!README.md
